@@ -22,16 +22,18 @@ Redux must do tutorial - https://www.youtube.com/watch?v=5yEG6GhoJBs&t=922s
 
 
 ## Let's learn NextJS
+>
+NextJS 14 full course (max two weeks) - https://www.youtube.com/watch?v=ZjAqacIC_3c
 
 ## Tailwind CSS
 >
-Tailwind css official docs (read core concepts at least and ensure to refer when needed) - https://tailwindcss.com/docs/installation
+Tailwind CSS official docs (read core concepts at least and ensure to refer when needed) - https://tailwindcss.com/docs/installation
 >
 CSS Flexbox vs Grid - https://blog.logrocket.com/css-flexbox-vs-css-grid/
 >
 Tailwind with Reactjs - https://medium.com/@nwokichaamarachi/level-up-your-react-apps-with-tailwind-css-a-step-by-step-guide-51bc2b5102ce
 
-##Programming
+## Programming
 >
 Paradigms - https://www.freecodecamp.org/news/an-introduction-to-programming-paradigms/#what-is-a-programming-paradigm
 >
@@ -39,6 +41,6 @@ JS Programming paradigms - https://www.linkedin.com/pulse/imperative-vs-declarat
 >
 Tailwind and Reactjs Navbar tutorial - https://www.youtube.com/watch?v=78YM00SO6uk
 
-## Github tutorials
+## GitHub tutorials
 https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories
 
