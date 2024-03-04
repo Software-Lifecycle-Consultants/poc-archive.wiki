@@ -1,6 +1,6 @@
 # JavaScript Framework learning materials
 
-Trainee interns following SE pathway can go through the following learning materials to get a better understanding of Javascript based frameworks and tool kits. 
+Trainee interns following SE pathway can go through the following learning materials to get a better understanding of JavaScript based frameworks and tool kits. 
 
 ## Let's learn JavaScript
 >
@@ -22,6 +22,14 @@ Redux must do tutorial - https://www.youtube.com/watch?v=5yEG6GhoJBs&t=922s
 
 
 ## Let's learn NextJS
+
+## Tailwind CSS
+>
+Tailwind css official docs (read core concepts at least and ensure to refer when needed) - https://tailwindcss.com/docs/installation
+>
+CSS Flexbox vs Grid - https://blog.logrocket.com/css-flexbox-vs-css-grid/
+>
+Tailwind with Reactjs - https://medium.com/@nwokichaamarachi/level-up-your-react-apps-with-tailwind-css-a-step-by-step-guide-51bc2b5102ce
 
 ##Programming
 >
