@@ -14,6 +14,8 @@ JS usage - https://javascript.info/
 >
 Must read introduction to the DOM and its role in ReactJS - https://www.freecodecamp.org/news/reactjs-basics-dom-components-declarative-views/
 >
+Converting a HTML design to reactJS (must do) - https://www.freecodecamp.org/news/intro-to-react-components/
+>
 What is Redux in 100s - https://www.youtube.com/watch?v=_shA5Xwe8_4
 >
 Basic redux usage tutorial (old version but good for understanding) - https://www.youtube.com/watch?v=JkBi7l_6mEA
