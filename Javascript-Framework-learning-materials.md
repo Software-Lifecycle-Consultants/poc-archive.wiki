@@ -29,11 +29,11 @@ Trainee interns following SE pathway can go through the following learning mater
 
 ## Tailwind CSS
 >
-2. Tailwind CSS official docs (read core concepts at least and ensure to refer when needed) - https://tailwindcss.com/docs/installation
+1. Tailwind CSS official docs (read core concepts at least and ensure to refer when needed) - https://tailwindcss.com/docs/installation
 >
-3. CSS Flexbox vs Grid - https://blog.logrocket.com/css-flexbox-vs-css-grid/
+2. CSS Flexbox vs Grid - https://blog.logrocket.com/css-flexbox-vs-css-grid/
 >
-4. Tailwind with Reactjs - https://medium.com/@nwokichaamarachi/level-up-your-react-apps-with-tailwind-css-a-step-by-step-guide-51bc2b5102ce
+3. Tailwind with Reactjs - https://medium.com/@nwokichaamarachi/level-up-your-react-apps-with-tailwind-css-a-step-by-step-guide-51bc2b5102ce
 
 ## Programming
 >
