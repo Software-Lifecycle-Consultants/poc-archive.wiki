@@ -2,7 +2,7 @@
 
 Trainee interns following SE pathway can go through the following learning materials to get a better understanding of JavaScript based frameworks and tool kits. 
 
-## Let's learn JavaScript
+## JavaScript
 >
 1. What is JavaScript about - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
 >
@@ -10,7 +10,7 @@ Trainee interns following SE pathway can go through the following learning mater
 >
 3. JS usage - https://javascript.info/
 
-## Let's learn ReactJS 
+## ReactJS 
 >
 1. Must read introduction to the DOM and its role in ReactJS - https://www.freecodecamp.org/news/reactjs-basics-dom-components-declarative-views/
 >
@@ -23,7 +23,7 @@ Trainee interns following SE pathway can go through the following learning mater
 5. Redux must do tutorial - https://www.youtube.com/watch?v=5yEG6GhoJBs&t=922s
 
 
-## Let's learn NextJS
+## NextJS
 >
 1. NextJS 14 full course (max two weeks) - https://www.youtube.com/watch?v=ZjAqacIC_3c
 
@@ -42,3 +42,6 @@ Trainee interns following SE pathway can go through the following learning mater
 2. JS Programming paradigms - https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis/
 >
 3. Tailwind and Reactjs Navbar tutorial - https://www.youtube.com/watch?v=78YM00SO6uk
+
+## Debugging
+1. Node JS : https://www.youtube.com/watch?v=4UGyzRo8Dsk&ab_channel=JayMartMedia
