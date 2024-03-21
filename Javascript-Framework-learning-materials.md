@@ -42,7 +42,3 @@ Trainee interns following SE pathway can go through the following learning mater
 2. JS Programming paradigms - https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis/
 >
 3. Tailwind and Reactjs Navbar tutorial - https://www.youtube.com/watch?v=78YM00SO6uk
-
-## GitHub tutorials
-1. https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories
-2. https://www.youtube.com/watch?v=oa1wXWeH1IQ
