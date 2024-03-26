@@ -44,6 +44,7 @@ Trainee interns following SE pathway can go through the following learning mater
 3. Tailwind and Reactjs Navbar tutorial - https://www.youtube.com/watch?v=78YM00SO6uk
 
 ## Debugging
+
 1. Node JS : https://www.youtube.com/watch?v=4UGyzRo8Dsk&ab_channel=JayMartMedia
 2. https://www.youtube.com/watch?v=9UnTWiMKDIQ&ab_channel=CodingLocker
 3. https://www.youtube.com/watch?v=KjjvdQo_Vzg&ab_channel=KendoUI
