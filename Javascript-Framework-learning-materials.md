@@ -43,10 +43,22 @@ Trainee interns following SE pathway can go through the following learning mater
 >
 3. Tailwind and Reactjs Navbar tutorial - https://www.youtube.com/watch?v=78YM00SO6uk
 
+## NodeJS 
+1. Beginners Guide:  https://www.youtube.com/watch?v=ENrzD9HAZK4&ab_channel=Fireship
+
+2. How you create a simple node server: https://www.youtube.com/watch?v=x1cEbRIrOu4&ab_channel=Codevolution
+
+3. How you can handle a JSON response: https://www.youtube.com/watch?v=eTXEL921gT4&ab_channel=Codevolution
+
+
 ## NodeJS Debugging
 
 1. https://www.youtube.com/watch?v=4UGyzRo8Dsk&ab_channel=JayMartMedia
+
 2. https://www.youtube.com/watch?v=9UnTWiMKDIQ&ab_channel=CodingLocker
+
 3. https://www.youtube.com/watch?v=KjjvdQo_Vzg&ab_channel=KendoUI
+
 4. https://www.youtube.com/watch?v=w4Uz06b8BOE&ab_channel=MicrosoftDeveloper
+
 5. https://www.youtube.com/watch?v=rfyKeGaw8Jw&ab_channel=ProgrammingwithBasar
