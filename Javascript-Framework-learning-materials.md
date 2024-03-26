@@ -45,3 +45,7 @@ Trainee interns following SE pathway can go through the following learning mater
 
 ## Debugging
 1. Node JS : https://www.youtube.com/watch?v=4UGyzRo8Dsk&ab_channel=JayMartMedia
+2. https://www.youtube.com/watch?v=9UnTWiMKDIQ&ab_channel=CodingLocker
+3. https://www.youtube.com/watch?v=KjjvdQo_Vzg&ab_channel=KendoUI
+4. https://www.youtube.com/watch?v=w4Uz06b8BOE&ab_channel=MicrosoftDeveloper
+5. https://www.youtube.com/watch?v=rfyKeGaw8Jw&ab_channel=ProgrammingwithBasar
