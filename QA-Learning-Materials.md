@@ -1,6 +1,6 @@
 # Basic understating of Testing
 1. [Software Testing: Understanding Quality Assurance](https://softwareconsultant.org/software-testing-understanding-quality-assurance/)
-2.[Levels of Testing - Unit, Integration, System & Acceptance | ArtOfTesting](https://www.youtube.com/watch?v=v-mIDYqotf8&ab_channel=ArtOfTesting)
+2. [Levels of Testing - Unit, Integration, System & Acceptance | ArtOfTesting](https://www.youtube.com/watch?v=v-mIDYqotf8&ab_channel=ArtOfTesting)
 3. [What is Regression Testing | Smoke Testing | Sanity Testing | Software Testing | Adhoc Testing](https://www.youtube.com/watch?v=ejV2unask2A&ab_channel=DevDbQa)
 
 # Understanding User Stories and how to write Test Cases
